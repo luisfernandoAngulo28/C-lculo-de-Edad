@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Cálculo de Edad</string>
+    
+    <!-- MainActivity -->
+    <string name="title_main">Cálculo de Edad</string>
+    <string name="label_birth_date">Ingrese su fecha de nacimiento:</string>
+    <string name="hint_birth_date">dd/MM/yyyy (ej: 15/03/2000)</string>
+    <string name="btn_calculate">Calcular Edad</string>
+    <string name="btn_select_date">Seleccionar Fecha</string>
+    <string name="error_empty_date">Por favor ingrese una fecha</string>
+    <string name="error_invalid_format">Formato de fecha inválido. Use dd/MM/yyyy</string>
+    <string name="error_future_date">La fecha no puede ser futura</string>
+    
+    <!-- SecondActivity -->
+    <string name="title_result">Resultado del Cálculo</string>
+    <string name="label_birth_date_result">Fecha de Nacimiento:</string>
+    <string name="label_your_age">Tu edad es:</string>
+    <string name="label_born_on">Naciste un:</string>
+    <string name="label_days_lived">Días vividos:</string>
+    <string name="label_next_birthday">Próximo cumpleaños:</string>
+    <string name="btn_back">Volver</string>
+    <string name="btn_share">Compartir</string>
+    <string name="age_format">%1$d años, %2$d meses y %3$d días</string>
+    <string name="days_format">%1$d días</string>
+    <string name="next_birthday_format">En %1$d días (%2$s)</string>
+    <string name="error_calculate">Error al calcular la edad. Verifique el formato de la fecha.</string>
+    
+    <!-- Share -->
+    <string name="share_title">Compartir edad</string>
+    <string name="share_text">Mi edad es: %1$s\nNací el: %2$s\nHe vivido: %3$s días 🎂</string>
+    
+    <!-- Days of week -->
+    <string name="monday">Lunes</string>
+    <string name="tuesday">Martes</string>
+    <string name="wednesday">Miércoles</string>
+    <string name="thursday">Jueves</string>
+    <string name="friday">Viernes</string>
+    <string name="saturday">Sábado</string>
+    <string name="sunday">Domingo</string>
+</resources>
